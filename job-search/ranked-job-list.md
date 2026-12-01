@@ -1,5 +1,5 @@
 # Ranked Job Opportunities — Google / Microsoft / Mid-Tier / Agency
-## Alireza Assarzadegan | November 22, 2026 (Updated)
+## Alireza Assarzadegan | December 1, 2026 (Updated)
 
 > **Strategy reminder:** Public brand = Canvers Media founder. Career path to big tech = fully private. No public signals.
 
@@ -33,7 +33,17 @@
 - **Match score:** ★★★★★
 - **Why:** رزومه تایلر شده قبلا آماده‌ست. تخصص Google Ads + مشاوره مشتری + رشد درآمد.
 
-### 4. Partnerships Marketing Manager, Global Ads Marketing
+### 4. Senior Account Manager, LCS, Auto
+- **Location:** Toronto, ON (On-Site)
+- **Salary:** CAD $138,000–$141,000 + 40% bonus target + equity + benefits
+- **Link:** [Google Careers](https://www.google.com/about/careers/applications/jobs/results/94447041978999494-senior-account-manager-lcs-auto)
+- **Requirements:** Bachelor's + 5 years sales/advertising/account management; Preferred: 3 years digital marketing, 2 years project management, Google Ads experience
+- **Resume variant:** `resume-google-lcs-auto-account-manager` (ساخته شده)
+- **Cover letter:** `cover-letter-google-lcs-auto` (ساخته شده)
+- **Match score:** ★★★★★
+- **Why:** Large Customer Sales — مدیریت اکانت‌های Fortune 500 در بخش Automotive. تجربه 8+ ساله در Google Ads، مدیریت enterprise account، و consultative selling کاملا مطابقه. حقوق بالا + equity. این شغل در تیم LCS هست که مستقیما با بزرگترین برندهای جهان کار می‌کنه.
+
+### 5. Partnerships Marketing Manager, Global Ads Marketing (was #4)
 - **Location:** Toronto, ON or New York, NY
 - **Salary:** Not listed (mid-level role)
 - **Link:** [Google Careers](https://www.google.com/about/careers/applications/jobs/results/98360037600043718-partnerships-marketing-manager/)
